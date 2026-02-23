@@ -23,7 +23,7 @@ data:
     pos_threshold: 0            # Threshold for positive class
     pos_frac: 0.           # Fraction of positive samples in the dataset
     random:
-      train_ratio: 0.2
+      train_ratio: 0.8
       train_val_ratio: 0.1            # Ratio of train to val in the training set
       test_ratio: 0.2
       shuffle_by_tile: true  # Shuffle files before splitting
@@ -109,3 +109,4 @@ output:
 logging:
   log_dir: "logs/"                     # Directory for logging
   log_interval: 100                     # Log training status every N batches
+
